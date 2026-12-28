@@ -8,6 +8,10 @@
 
 **The oath: one paw up, sofa fabric still hooked on the claw.** A plump orange tabby sits beside the teal sofa it plainly wrecked, chin raised and eyes half-lidded in utter innocence, while claw tears, bursting stuffing, a cat-shaped dent and a feather on his head tell the opposite story. Built for make.fun's [One Image: The Cat Who Definitely Didn't Touch the Sofa](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a) contest.
 
+## How the joke reads
+
+The first version looked startled, which read as guilt. This version keeps the cat calm and smug, one paw raised as if swearing an oath, with a strip of sofa fabric still hooked on the claw. The evidence does the accusing; the cat never breaks character, and the feather on his head is the final witness.
+
 ## Run it
 
 ```sh
